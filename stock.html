@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controlador de Stock</title>
+    <link rel="stylesheet" href="stock.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Controlador de Stock</h1>
+
+    <div class="formulario">
+        <input type="text" id="producto" placeholder="Producto">
+        <input type="number" id="cantidad" placeholder="Cantidad">
+        <button onclick="agregarProducto()">Agregar</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Cantidad</th>
+                <th>Estado</th>
+                <th>agregar o sacar</th>
+            </tr>
+        </thead>
+        <tbody id="tablaStock"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
